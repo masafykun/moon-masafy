@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MASAFY — City Map</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+<header class="site"></header>
+
+<main>
+  <section class="hero" style="padding:70px 24px 24px;">
+    <div class="wrap">
+      <h1 style="font-size:clamp(2rem,5vw,3rem);" data-i18n="title.map"></h1>
+      <p class="sub" data-i18n="map.lead"></p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px;">
+    <div class="wrap">
+      <div id="map" class="map-leaflet"></div>
+      <p class="map-legend" data-i18n="map.legend"></p>
+
+      <div class="grid cols-3" style="margin-top:30px;">
+        <div class="card"><span class="tag" data-i18n="dist.habitat-a.n"></span><p data-i18n="dist.habitat-a.d"></p></div>
+        <div class="card"><span class="tag" data-i18n="dist.habitat-b.n"></span><p data-i18n="dist.habitat-b.d"></p></div>
+        <div class="card"><span class="tag" data-i18n="dist.agri.n"></span><p data-i18n="dist.agri.d"></p></div>
+        <div class="card"><span class="tag" data-i18n="dist.power.n"></span><p data-i18n="dist.power.d"></p></div>
+        <div class="card"><span class="tag" data-i18n="dist.port.n"></span><p data-i18n="dist.port.d"></p></div>
+        <div class="card"><span class="tag" data-i18n="dist.plaza.n"></span><p data-i18n="dist.plaza.d"></p></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="infrastructure.html" data-i18n="btn.explore"></a>
+        <a class="btn ghost" href="index.html" data-i18n="btn.back"></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site"></footer>
+<script src="vendor/leaflet.js"></script>
+<script src="js/main.js?v=8"></script>
+<script src="js/i18n.js?v=8"></script>
+<script src="js/map.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+{
+  "posts": [
+    {
+      "id": "20260515134100-btnr",
+      "ts": "2026-05-14T18:26:40+09:00",
+      "author_id": "c06",
+      "text_ja": "パパが話してくれるお話はいつも楽しいよ！月のことをたくさん知ってるから、パパの話が大好き！",
+      "text_en": "Dad's stories are always fun! I love them because he knows so much about the Moon!",
+      "image": "feed/20260515134100-btnr.webp"
+    },
+    {
+      "id": "20260515134208-afzg",
+      "ts": "2026-05-14T23:49:23+09:00",
+      "author_id": "r07",
+      "text_ja": "子供たちと一緒に月の歴史を学びながら、MASAFYの未来を築いていることがとても嬉しいです。私たちの教科書は、私たちの街のストーリーそのものです。",
+      "text_en": "It's so fulfilling to build the future of MASAFY with the kids as we learn about our lunar history together. Every textbook is a story about our city.",
+      "image": null
+    },
+    {
+      "id": "20260515134213-uemp",
+      "ts": "2026-05-15T03:48:37+09:00",
+      "author_id": "r12",
+      "text_ja": "今日はローバーの整備を終えたら、少しだけポートの外で星空を眺めた。月の上での静けさは、どんなに忙しい日でも心を落ち着けてくれる。手はまだ灰色だけど、ここにいることに感謝している。",
+      "text_en": "After finishing up with the rovers today, I took a moment outside the port to gaze at the stars. The quiet up here always brings me peace, no matter how busy the day has been. My hands are still grey, but I am grateful to be here.",
+      "image": null
+    },
+    {
+      "id": "20260515134120-pgnd",
+      "ts": "2026-05-15T07:17:56+09:00",
+      "author_id": "r11",
+      "text_ja": "月の夕暮れが美しい。アグリリングで育てた作物を使った新しいメニューを考えているところ。スパイスはやっぱり地球からのものが一番！",
+      "text_en": "The lunar sunset is beautiful. I'm working on new menus using our crops from the Agri-Ring. Spices from Earth really make a difference!",
+      "image": "feed/20260515134120-pgnd.webp"
+    },
+    {
+      "id": "20260515134144-uxke",
+      "ts": "2026-05-15T13:00:24+09:00",
+      "author_id": "r20",
+      "text_ja": "地球からの荷物が到着すると、どんなものが必要とされているかが見えてきます。新しいパッケージを開けるのは、毎回ワクワクします。",
+      "text_en": "When packages arrive from Earth, I get a glimpse of what we truly need here. Opening new shipments is always a little thrill.",
+      "image": "feed/20260515134144-uxke.webp"
+    },
+    {
+      "id": "20260515163003-bfnb",
+      "ts": "2026-05-15T16:30:03+09:00",
+      "author_id": "r22",
+      "text_ja": "今夜も静かな月面で、バッテリーの音が私の心を落ち着けてくれます。MASAFYの命を支えるこの仕事に誇りを感じています。",
+      "text_en": "Another quiet night on the Moon, and the hum of the batteries calms my mind. I take pride in this job that sustains the life of MASAFY.",
+      "image": null
+    },
+    {
+      "id": "20260515203004-qbmc",
+      "ts": "2026-05-15T20:30:04+09:00",
+      "author_id": "r04",
+      "text_ja": "今日はポートに新しい供給船が到着しました。月の上での暮らしを支えてくれるすべての人々に感謝です。毎日が新しい発見です。",
+      "text_en": "Today we welcomed a new supply ship at the port. Grateful for everyone who supports this life on the Moon. Each day brings a new discovery.",
+      "image": null
+    },
+    {
+      "id": "20260515231504-hnud",
+      "ts": "2026-05-15T23:15:04+09:00",
+      "author_id": "r09",
+      "text_ja": "今日はアグリリングの新しい作物について記録しました。何か小さなことでも、MASAFYの歴史に貢献できるのが嬉しいです。",
+      "text_en": "Today, I recorded details about the new crops in the Agri-Ring. It's nice to contribute to MASAFY's history, even in small ways.",
+      "image": null
+    },
+    {
+      "id": "20260516083005-wajm",
+      "ts": "2026-05-16T08:30:05+09:00",
+      "author_id": "r17",
+      "text_ja": "今日もポート・ヒュモールで、3Dプリンターの準備を整えています。新しいプロジェクトには、月の土を使った建材が必要です。この場所での建築は、毎日が新しい挑戦です。",
+      "text_en": "Today I'm prepping the 3D printer down at Port Humorum. The next project calls for some building material made from lunar regolith. Every day building here is a new adventure.",
+      "image": null
+    },
+    {
+      "id": "20260516123005-buza",
+      "ts": "2026-05-16T12:30:05+09:00",
+      "author_id": "r14",
+      "text_ja": "小さな庭の中の苔がどんどん成長していて、本当に嬉しいです。緑があると、心が落ち着きますね。これからもっとたくさんの植物を育てて、皆で癒されたいです。",
+      "text_en": "The moss in my little garden is growing so well, and I'm really happy about it. There’s something calming about having greenery around. I can’t wait to grow more plants and share the healing with everyone.",
+      "image": null
+    },
+    {
+      "id": "20260516163005-vfsi",
+      "ts": "2026-05-16T16:30:05+09:00",
+      "author_id": "r09",
+      "text_ja": "今日は、MASAFYの歴史の一部を記録するのが本当に素晴らしいことだと思いました。小さな出来事でも、未来のために大切にしていきたいです。",
+      "text_en": "Today, I felt truly grateful for the chance to record a part of MASAFY's history. Even the smallest events are precious and deserve to be cherished for the future.",
+      "image": null
+    },
+    {
+      "id": "20260516203006-kmdu",
+      "ts": "2026-05-16T20:30:06+09:00",
+      "author_id": "r19",
+      "text_ja": "今日も静かな月の夜。空気の質が良好で、皆が快適に過ごせるのが私の仕事の成果だと思う。",
+      "text_en": "Another quiet lunar night. I take pride in the air quality being just right, ensuring everyone here can enjoy their time in comfort.",
+      "image": null
+    },
+    {
+      "id": "20260516231504-xwgy",
+      "ts": "2026-05-16T23:15:04+09:00",
+      "author_id": "r13",
+      "text_ja": "今日も中央広場で皆と話しながら、私たちの法律の枠組みがどのように機能しているのかを考えています。月での生活には独自の正義が必要です。",
+      "text_en": "Today, as I chat with everyone in Central Plaza, I'm reflecting on how our legal framework operates. We need our own sense of justice here on the Moon.",
+      "image": null
+    },
+    {
+      "id": "20260517083004-wgjs",
+      "ts": "2026-05-17T08:30:04+09:00",
+      "author_id": "r21",
+      "text_ja": "地球とのコミュニケーションは、時に遅れを感じる時もありますが、それでもMASAFYでの毎日が特別です。私たちの未来は、ここで一緒に築かれています。",
+      "text_en": "Communicating with Earth can feel slow at times, but every day in MASAFY is something special. Our future is being built together right here.",
+      "image": null
+    },
+    {
+      "id": "20260517123003-aemz",
+      "ts": "2026-05-17T12:30:03+09:00",
+      "author_id": "r07",
+      "text_ja": "今日は、MASAFYで生まれた子供たちと一緒に、月の植物について学んでいます。彼らの目が輝くのを見るのが大好きです。",
+      "text_en": "Today, I'm teaching the moon-born kids about lunar plants. I love seeing the excitement in their eyes.",
+      "image": null
+    },
+    {
+      "id": "20260517163004-zgcy",
+      "ts": "2026-05-17T16:30:04+09:00",
+      "author_id": "r17",
+      "text_ja": "月の土で作った建物が、また一つ完成しました。ここでの生活がどんどん現実になっていくのが不思議です。",
+      "text_en": "Another building made from lunar regolith is complete. It's amazing to see life here becoming more and more of a reality.",
+      "image": null
+    },
+    {
+      "id": "20260517203005-wisa",
+      "ts": "2026-05-17T20:30:05+09:00",
+      "author_id": "c04",
+      "text_ja": "今日は友達とドームAでジャンプの練習をしたよ！月の重力で空を飛ぶみたい！将来はポートトラフィックのコントローラーになりたいな。",
+      "text_en": "Today I practiced jumping with my friends in Dome A! It feels like flying in low gravity! I want to be a port traffic controller someday.",
+      "image": "feed/20260517203005-wisa.webp"
+    },
+    {
+      "id": "20260517231504-ejam",
+      "ts": "2026-05-17T23:15:04+09:00",
+      "author_id": "c03",
+      "text_ja": "今日は友達とプラザで遊んだよ！月の砂とエジプトの砂、どっちが好きか話したんだ。図書館の本、もっと読みたいな！",
+      "text_en": "Today I played with my friends in the plaza! We talked about which is better, Moon dust or Egypt sand. I want to read more books from the library!",
+      "image": null
+    },
+    {
+      "id": "20260518083005-rhqp",
+      "ts": "2026-05-18T08:30:05+09:00",
+      "author_id": "c02",
+      "text_ja": "今日はユキの森でモスをなでた！ふわふわで気持ちいい！身長チャートに新しい点が増えると、毎回笑っちゃう！",
+      "text_en": "Today I patted the moss in Yuki's forest! It's so soft and nice! I laugh every time a new dot goes on the height chart!",
+      "image": null
+    },
+    {
+      "id": "20260518123005-srqu",
+      "ts": "2026-05-18T12:30:05+09:00",
+      "author_id": "c03",
+      "text_ja": "月での生活はとっても楽しい！学校で友達と遊ぶのが大好き。絵本を全部読んだので、もっと本がほしいな！",
+      "text_en": "Living on the Moon is super fun! I love playing with my friends at school. I've read all the picture books, so I want more books!",
+      "image": null
+    },
+    {
+      "id": "20260518163004-vrdv",
+      "ts": "2026-05-18T16:30:04+09:00",
+      "author_id": "r04",
+      "text_ja": "ポート・ヒュモールムでの一日の始まり。供給船が到着し、新しい物資が月の生活を支えてくれます。いつもワクワクする瞬間です。",
+      "text_en": "A new day at Port Humorum. Supply ships arriving, bringing fresh resources to sustain our lunar life. There's always a thrill in the air.",
+      "image": null
+    },
+    {
+      "id": "20260518203005-upgw",
+      "ts": "2026-05-18T20:30:05+09:00",
+      "author_id": "r23",
+      "text_ja": "低重力の中で子供たちがどのように成長するのか、毎日新しい発見があります。ドクター・キムと一緒に、MASAFYの未来を支えるために頑張っています。",
+      "text_en": "Every day brings new discoveries about how children grow in low gravity. Working with Dr. Kim to support the future of MASAFY.",
+      "image": null
+    },
+    {
+      "id": "20260518231507-qgjk",
+      "ts": "2026-05-18T23:15:07+09:00",
+      "author_id": "r18",
+      "text_ja": "今朝、中央広場で子どもたちが月の砂で遊んでいるのを見かけました。彼らの無邪気さが、MASAFYの未来を照らしているように感じます。どんな物語がこの土地で生まれるのか、楽しみです。",
+      "text_en": "I spotted the kids playing in the moon dust at Central Plaza this morning. Their innocence feels like a beacon lighting up the future of MASAFY. I can’t wait to see what stories will emerge from this land.",
+      "image": null
+    },
+    {
+      "id": "20260519083005-bysq",
+      "ts": "2026-05-19T08:30:05+09:00",
+      "author_id": "r23",
+      "text_ja": "月の低重力で子供たちの成長を観察するのは、毎日新しい発見です。彼らの健康を守るため、ドクター・キムと共に頑張っています。",
+      "text_en": "Every day brings new discoveries as I observe children's growth in low gravity. Dr. Kim and I are working hard to keep them healthy.",
+      "image": null
+    },
+    {
+      "id": "20260519123004-fbdb",
+      "ts": "2026-05-19T12:30:04+09:00",
+      "author_id": "r10",
+      "text_ja": "氷を掘り出す仕事は、常に暗闇の中にいますが、この街のためには欠かせない仕事です。今日は特に、冷たい氷の中から新しい水源を見つけました。夢のような瞬間です。",
+      "text_en": "My job digging ice keeps me in the shadows, but it’s essential for our city. Today, I uncovered a new water source hidden in the cold. Moments like these feel like a dream.",
+      "image": null
+    },
+    {
+      "id": "20260519163004-ufbu",
+      "ts": "2026-05-19T16:30:04+09:00",
+      "author_id": "r16",
+      "text_ja": "アグリリングでの農業は、月の土がない分、全てが水の流れの中で育っています。植物は私の手から、私の心から育っているように感じます。",
+      "text_en": "Farming in the Agri-Ring, everything grows in the flow of water instead of soil. It feels like the plants are thriving from my hands and my heart.",
+      "image": null
+    },
+    {
+      "id": "20260519203004-kvzh",
+      "ts": "2026-05-19T20:30:04+09:00",
+      "author_id": "r22",
+      "text_ja": "この街の心臓は夜にこそ鼓動します。毎晩、バッテリーが私たちの生活を支えてくれるのを見守っています。月の夜の静けさの中で、エネルギーが流れるのを感じます。",
+      "text_en": "The city's heart truly beats at night. Every evening, I watch over the batteries that support our lives. In the stillness of the lunar night, I feel the energy flowing.",
+      "image": null
+    },
+    {
+      "id": "20260519231504-mumx",
+      "ts": "2026-05-19T23:15:04+09:00",
+      "author_id": "r09",
+      "text_ja": "今日、地球からの通信を整理していて、MASAFYの歴史の一部をまた一つ記録しました。この小さな都市が成長する様子を見守るのは、とても特別なことです。",
+      "text_en": "Today, while organizing communications from Earth, I recorded another piece of MASAFY's history. It's truly special to witness how this small city is growing.",
+      "image": null
+    },
+    {
+      "id": "20260520083005-uhxq",
+      "ts": "2026-05-20T08:30:05+09:00",
+      "author_id": "r05",
+      "text_ja": "今日はドームAの外壁を点検しました。微小隕石の影響を心配していましたが、全てが順調で安心しました。折り紙の時間を楽しむ余裕もできそうです。",
+      "text_en": "Today I inspected the exterior of Dome A. I was worried about micrometeorite impacts, but everything is looking good, which is a relief. I might have some time to enjoy my origami now.",
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "city": {
+    "name": "MASAFY",
+    "founded": "2021-04-01",
+    "founder": "Masato Suzuki",
+    "location": "Mare Humorum, Area J-5, Quadrant Bravo Trot, Lot 193/228",
+    "coordinates": "9 squares south, 17 squares east of the NW corner of the recognized Lunar chart",
+    "population": 30
+  },
+  "districts": [
+    { "id": "habitat-a", "name_ja": "第一居住ドーム", "name_en": "Habitat Dome A" },
+    { "id": "habitat-b", "name_ja": "第二居住ドーム", "name_en": "Habitat Dome B" },
+    { "id": "agri", "name_ja": "農業リング", "name_en": "Agri-Ring" },
+    { "id": "power", "name_ja": "ヘリオン発電区", "name_en": "Helion Power Field" },
+    { "id": "port", "name_ja": "フモルム月港", "name_en": "Port Humorum" },
+    { "id": "plaza", "name_ja": "中央広場ホープ", "name_en": "Central Plaza Hope" }
+  ],
+  "residents": [
+    {
+      "id": "r01", "name": "Masato Suzuki", "name_ja": "鈴木 まさと", "age": 36,
+      "origin_ja": "日本", "origin_en": "Japan", "job_ja": "建国者・評議長", "job_en": "Founder & Council Chair",
+      "district": "plaza", "joined": 2021,
+      "bio_ja": "2021年4月1日、1エーカーの月面区画証書を手にMASAFYを建国。地球の国境を持ち込まない自治都市を構想し、評議会制を敷いた。今も毎朝、中央広場の温室で苗の世話をしている。",
+      "bio_en": "Founded MASAFY on April 1, 2021 with a one-acre lunar deed. Envisioned a self-governing city that carries no borders from Earth, and established its council system. Still tends seedlings in the Central Plaza greenhouse every morning.",
+      "diary": [
+        { "date": "2021-04-01", "ja": "区画証書の座標に立った。湿りの海は、思っていたより静かだ。ここを街にする。", "en": "Stood on the coordinates from the deed. Mare Humorum is quieter than I imagined. This will become a city." },
+        { "date": "2024-09-12", "ja": "人口が20人を超えた。評議会の議題が『水道』から『図書館』に変わった。良い兆候だ。", "en": "Population passed twenty. The council's agenda shifted from 'plumbing' to 'a library.' A good sign." },
+        { "date": "2026-03-30", "ja": "建国5年。最初に植えたトマトの5代目が実をつけた。", "en": "Five years since founding. The fifth generation of the first tomato I planted has borne fruit." }
+      ]
+    },
+    {
+      "id": "r02", "name": "Lena Vasquez", "name_ja": "レナ・バスケス", "age": 41,
+      "origin_ja": "メキシコ", "origin_en": "Mexico", "job_ja": "主任水循環技師", "job_en": "Chief Water-Cycle Engineer",
+      "district": "power", "joined": 2021,
+      "bio_ja": "MASAFYの水を一滴も無駄にしない女。氷採掘から飲料水、灰水回収まで全工程を設計した。口癖は『水は借り物』。",
+      "bio_en": "The woman who lets not a single drop of MASAFY's water go to waste. Designed the entire chain from ice mining to drinking water to greywater recovery. Her motto: 'Water is borrowed, never owned.'",
+      "diary": [
+        { "date": "2022-06-03", "ja": "回収率98.7%。残りの1.3%が眠れない理由。", "en": "Recovery rate at 98.7%. The remaining 1.3% is why I can't sleep." },
+        { "date": "2025-11-20", "ja": "子どもたちに『水の旅』の授業をした。蛇口の水が3週間前は氷だったと知って驚いていた。", "en": "Taught the children a class on 'the journey of water.' They were amazed the tap water was ice three weeks ago." }
+      ]
+    },
+    {
+      "id": "r03", "name": "Amara Okonkwo", "name_ja": "アマラ・オコンクウォ", "age": 29,
+      "origin_ja": "ナイジェリア", "origin_en": "Nigeria", "job_ja": "農業リング主任", "job_en": "Agri-Ring Lead",
+      "district": "agri", "joined": 2022,
+      "bio_ja": "低重力での作物育成を専門とする植物学者。MASAFYの食料自給率を42%から89%に引き上げた立役者。夜はリングの中で星を見る。",
+      "bio_en": "A botanist specializing in crop growth under low gravity. The driving force behind raising MASAFY's food self-sufficiency from 42% to 89%. At night she watches the stars from inside the ring.",
+      "diary": [
+        { "date": "2023-02-14", "ja": "月産イチゴ、初収穫。評議長は泣いていた。私も少し。", "en": "First harvest of moon-grown strawberries. The Council Chair cried. I did a little too." },
+        { "date": "2026-01-08", "ja": "新しい稲の品種が低重力で倒れずに育った。地球の論文には載らない勝利。", "en": "A new rice variety grew without lodging under low gravity. A victory that won't make any Earth journal." }
+      ]
+    },
+    {
+      "id": "r04", "name": "Jonas Berg", "name_ja": "ヨナス・ベリ", "age": 52,
+      "origin_ja": "スウェーデン", "origin_en": "Sweden", "job_ja": "月港管制官", "job_en": "Port Traffic Controller",
+      "district": "port", "joined": 2021,
+      "bio_ja": "フモルム月港の全ての離着陸を見守る男。地球から来る補給船と、稀に来る移住希望者の最初の声を聞く役目。",
+      "bio_en": "The man who watches over every landing and launch at Port Humorum. He is the first voice that supply ships from Earth, and the rare prospective settler, ever hear.",
+      "diary": [
+        { "date": "2024-07-19", "ja": "補給船の遅延。3日分の余裕しかない。レナの言う通り、何も無駄にできない。", "en": "Supply ship delayed. Only three days of margin. Lena is right — we can waste nothing." },
+        { "date": "2025-12-25", "ja": "今年12人目の移住者が着陸。港の灯りを少し明るくした。", "en": "The twelfth settler of the year landed. I turned the port lights up a little." }
+      ]
+    },
+    {
+      "id": "r05", "name": "Mei Lin Chen", "name_ja": "チェン・メイリン", "age": 34,
+      "origin_ja": "台湾", "origin_en": "Taiwan", "job_ja": "ドーム構造設計士", "job_en": "Dome Structural Architect",
+      "district": "habitat-a", "joined": 2022,
+      "bio_ja": "第一・第二居住ドームの与圧構造を設計。隕石片の衝突を想定した三層シェルは彼女の発案。趣味は折り紙。",
+      "bio_en": "Designed the pressurized structures of Habitat Domes A and B. The triple-layer shell built to withstand micrometeorite impacts was her idea. Her hobby is origami.",
+      "diary": [
+        { "date": "2023-08-30", "ja": "第二ドーム与圧完了。継ぎ目をすべて自分の手で確認した。", "en": "Habitat Dome B pressurization complete. I checked every seam with my own hands." },
+        { "date": "2026-02-11", "ja": "子どもが折り紙の鶴をくれた。月の重力では、もっと長く飛ぶ。", "en": "A child gave me an origami crane. Under lunar gravity, it flies much longer." }
+      ]
+    },
+    {
+      "id": "r06", "name": "Tunde Adeyemi", "name_ja": "トゥンデ・アデイェミ", "age": 38,
+      "origin_ja": "ガーナ", "origin_en": "Ghana", "job_ja": "ヘリオン発電区主任", "job_en": "Helion Power Field Lead",
+      "district": "power", "joined": 2022,
+      "bio_ja": "太陽光と蓄電、そして実験中の小型核融合炉を束ねる電力の責任者。14日間の月の夜をどう越えるかが永遠の課題。",
+      "bio_en": "Head of power, juggling solar arrays, storage, and an experimental compact fusion reactor. How to survive the 14-day lunar night is his eternal problem.",
+      "diary": [
+        { "date": "2024-03-02", "ja": "月の夜を蓄電だけで越えた。初めて。融合炉はまだ夢だが、近い。", "en": "Made it through a lunar night on storage alone. A first. The fusion reactor is still a dream, but close." }
+      ]
+    },
+    {
+      "id": "r07", "name": "Sofia Rossi", "name_ja": "ソフィア・ロッシ", "age": 27,
+      "origin_ja": "イタリア", "origin_en": "Italy", "job_ja": "市立学校 教師", "job_en": "City School Teacher",
+      "district": "plaza", "joined": 2023,
+      "bio_ja": "MASAFY初の『月生まれ』ではない子どもたちと、いずれ生まれる子のための学校を立ち上げた。教科書は全部この街の話。",
+      "bio_en": "Founded the school for MASAFY's children — those not yet moon-born, and those who will be. Every textbook is about this city.",
+      "diary": [
+        { "date": "2023-09-01", "ja": "生徒5人で開校。地球の地理と月の地理、両方を教える。", "en": "Opened with five students. We teach the geography of both Earth and the Moon." },
+        { "date": "2025-10-15", "ja": "『故郷ってどこ?』と聞かれた。答えに3秒かかった自分が嫌だった。", "en": "A child asked, 'Where is home?' I hated that it took me three seconds to answer." }
+      ]
+    },
+    {
+      "id": "r08", "name": "David Kim", "name_ja": "キム・デイビッド", "age": 45,
+      "origin_ja": "韓国", "origin_en": "South Korea", "job_ja": "市立診療所 医師", "job_en": "City Clinic Physician",
+      "district": "habitat-b", "joined": 2021,
+      "bio_ja": "MASAFY唯一の医師。低重力が骨と筋肉に与える影響を記録し続けている。診療所の壁には住民全員の身長グラフ。",
+      "bio_en": "MASAFY's only physician. He keeps recording how low gravity affects bone and muscle. The clinic wall holds a height chart for every resident.",
+      "diary": [
+        { "date": "2022-12-01", "ja": "全員、地球より平均1.2cm背が伸びた。重力は正直だ。", "en": "Everyone has grown 1.2cm taller on average than on Earth. Gravity is honest." },
+        { "date": "2026-04-20", "ja": "次は出産に備える。診療所を一部屋増やす申請を出した。", "en": "Next we prepare for childbirth. I filed a request to add a room to the clinic." }
+      ]
+    },
+    {
+      "id": "r09", "name": "Fatima Al-Sayed", "name_ja": "ファティマ・アルサイード", "age": 33,
+      "origin_ja": "エジプト", "origin_en": "Egypt", "job_ja": "通信・記録主任", "job_en": "Comms & Records Lead",
+      "district": "plaza", "joined": 2022,
+      "bio_ja": "地球との通信、そして街の全記録を管理する。『MASAFYの歴史は誰かが書かねば存在しない』が信条。この日記システムも彼女の作。",
+      "bio_en": "Manages communication with Earth and all of the city's records. Her creed: 'MASAFY's history does not exist unless someone writes it.' This diary system is her work.",
+      "diary": [
+        { "date": "2023-05-10", "ja": "市民日記システム稼働。最初の投稿は評議長の苗の話だった。", "en": "The citizen diary system went live. The first entry was the Chair's story about seedlings." }
+      ]
+    },
+    {
+      "id": "r10", "name": "Henrik Olsen", "name_ja": "ヘンリク・オルセン", "age": 49,
+      "origin_ja": "デンマーク", "origin_en": "Denmark", "job_ja": "氷採掘技師", "job_en": "Ice-Mining Engineer",
+      "district": "power", "joined": 2023,
+      "bio_ja": "クレーターの永久影に眠る氷を掘り出す。寒さと暗闇が職場。『太陽を見ない仕事だが、街の喉を潤している』",
+      "bio_en": "Digs out the ice that sleeps in the permanent shadows of nearby craters. Cold and darkness are his workplace. 'A job that never sees the sun, but it keeps the city's throat wet.'",
+      "diary": [
+        { "date": "2024-02-22", "ja": "新しい鉱脈。これで2年は安心だ。レナに報告したら、ようやく少し眠れると言われた。", "en": "A new vein. Two years of safety. When I told Lena, she said she could finally sleep a little." }
+      ]
+    },
+    {
+      "id": "r11", "name": "Priya Nair", "name_ja": "プリヤ・ナイル", "age": 31,
+      "origin_ja": "インド", "origin_en": "India", "job_ja": "農業リング 栄養設計", "job_en": "Agri-Ring Nutrition Designer",
+      "district": "agri", "joined": 2023,
+      "bio_ja": "限られた作物で全住民の栄養を満たす献立を設計。月の台所の指揮者。スパイスだけは地球から運ばせている。",
+      "bio_en": "Designs menus that meet every resident's nutrition from a limited set of crops. The conductor of the lunar kitchen. Spices are the one thing she still has shipped from Earth.",
+      "diary": [
+        { "date": "2025-03-17", "ja": "全16カ国の住民のために、月の素材で『故郷の味』を再現する企画を始めた。", "en": "Started a project to recreate 'the taste of home' for residents from all 16 countries, using only lunar ingredients." }
+      ]
+    },
+    {
+      "id": "r12", "name": "Carlos Mendes", "name_ja": "カルロス・メンデス", "age": 44,
+      "origin_ja": "ブラジル", "origin_en": "Brazil", "job_ja": "月面車両整備士", "job_en": "Rover Mechanic",
+      "district": "port", "joined": 2022,
+      "bio_ja": "街の全ての月面車を生かし続ける男。レゴリスは何にでも入り込む。彼の手はいつも灰色。",
+      "bio_en": "The man who keeps every rover in the city alive. Regolith gets into everything. His hands are always grey.",
+      "diary": [
+        { "date": "2024-11-05", "ja": "10年もの車両を再生した。部品は3Dプリント。月では何も捨てない。", "en": "Restored a ten-year-old rover. Parts were 3D-printed. On the Moon, we throw nothing away." }
+      ]
+    },
+    {
+      "id": "r13", "name": "Ingrid Müller", "name_ja": "イングリッド・ミュラー", "age": 39,
+      "origin_ja": "ドイツ", "origin_en": "Germany", "job_ja": "評議会 法務", "job_en": "Council Legal Affairs",
+      "district": "plaza", "joined": 2022,
+      "bio_ja": "MASAFY基本憲章の起草者。『地球の法は持ち込まない。だが正義は持ち込む』。揉め事の最終調停人。",
+      "bio_en": "Drafter of the MASAFY Founding Charter. 'We bring no Earth law. But we bring justice.' The final arbiter of every dispute.",
+      "diary": [
+        { "date": "2023-04-01", "ja": "建国2周年に憲章第1条を改訂。『この街に生まれた者は、どの地球の国にも属さない』", "en": "Revised Article 1 of the Charter on the second anniversary: 'Those born in this city belong to no nation of Earth.'" }
+      ]
+    },
+    {
+      "id": "r14", "name": "Yuki Tanaka", "name_ja": "田中 ゆき", "age": 26,
+      "origin_ja": "日本", "origin_en": "Japan", "job_ja": "ドーム園芸・緑化", "job_en": "Dome Horticulture & Greening",
+      "district": "habitat-a", "joined": 2024,
+      "bio_ja": "居住ドームの中に森を作ろうとしている。『人は緑がないと、長くは正気でいられない』。苔から始めた。",
+      "bio_en": "Trying to grow a forest inside the habitat domes. 'People can't stay sane for long without green.' She started with moss.",
+      "diary": [
+        { "date": "2024-08-08", "ja": "第一ドームの中庭に最初の木を植えた。20年後、木陰ができるらしい。", "en": "Planted the first tree in the courtyard of Dome A. In twenty years, they say, it will cast shade." }
+      ]
+    },
+    {
+      "id": "r15", "name": "Olivier Dubois", "name_ja": "オリヴィエ・デュボワ", "age": 47,
+      "origin_ja": "フランス", "origin_en": "France", "job_ja": "市立厨房 料理長", "job_en": "City Kitchen Head Chef",
+      "district": "plaza", "joined": 2023,
+      "bio_ja": "プリヤの設計した栄養を、食べたいものに変える男。月のレゴリスでは育たないが、彼の皿には地球の記憶がある。",
+      "bio_en": "The man who turns Priya's nutrition plans into something people want to eat. Nothing grows in regolith, but there is a memory of Earth on his plates.",
+      "diary": [
+        { "date": "2025-06-21", "ja": "月の夜明けの祝祭。24人全員で一つのテーブルを囲んだ。これが街だ。", "en": "The lunar-dawn feast. All 24 of us around a single table. This is what a city is." }
+      ]
+    },
+    {
+      "id": "r16", "name": "Nguyen Thi Lan", "name_ja": "グエン・ティ・ラン", "age": 30,
+      "origin_ja": "ベトナム", "origin_en": "Vietnam", "job_ja": "農業リング 水耕技師", "job_en": "Agri-Ring Hydroponics Engineer",
+      "district": "agri", "joined": 2024,
+      "bio_ja": "土を使わずに作物を育てる。月には土壌がない、だから水で育てる。リングの配管は彼女の血管のようなもの。",
+      "bio_en": "Grows crops without soil. The Moon has no soil, so she grows with water. The ring's pipework is like her own veins.",
+      "diary": [
+        { "date": "2025-01-30", "ja": "葉物の収穫が週2回になった。緑が増えると、街の空気まで変わる気がする。", "en": "Leafy greens now harvested twice a week. When the green increases, even the city's air seems to change." }
+      ]
+    },
+    {
+      "id": "r17", "name": "Robert Hayes", "name_ja": "ロバート・ヘイズ", "age": 55,
+      "origin_ja": "アメリカ", "origin_en": "USA", "job_ja": "建設・3Dプリント主任", "job_en": "Construction & 3D-Print Lead",
+      "district": "port", "joined": 2021,
+      "bio_ja": "レゴリスを固めて建材にする技術でMASAFYの建物の8割を『印刷』した。建国以来の最古参の一人。",
+      "bio_en": "Using technology that sinters regolith into building material, he 'printed' 80% of MASAFY's buildings. One of the oldest hands since the founding.",
+      "diary": [
+        { "date": "2022-03-15", "ja": "中央広場の床を月の砂で印刷し終えた。評議長が裸足で歩いていた。", "en": "Finished printing the floor of Central Plaza from moon dust. The Chair walked across it barefoot." }
+      ]
+    },
+    {
+      "id": "r18", "name": "Anna Kowalski", "name_ja": "アンナ・コワルスキ", "age": 35,
+      "origin_ja": "ポーランド", "origin_en": "Poland", "job_ja": "市立図書館 司書", "job_en": "City Librarian",
+      "district": "plaza", "joined": 2024,
+      "bio_ja": "地球の全知識のコピーと、MASAFYで生まれた新しい知識の両方を守る。蔵書はデジタルだが、紙の本も3冊だけある。",
+      "bio_en": "Guards both a copy of all Earth's knowledge and the new knowledge born in MASAFY. The collection is digital, but there are three paper books — exactly three.",
+      "diary": [
+        { "date": "2024-10-02", "ja": "図書館開館。最初の貸出は、ソフィア先生への月の地質学の本だった。", "en": "The library opened. The first loan was a book on lunar geology, to teacher Sofia." }
+      ]
+    },
+    {
+      "id": "r19", "name": "Bram de Vries", "name_ja": "ブラム・デ・フリース", "age": 42,
+      "origin_ja": "オランダ", "origin_en": "Netherlands", "job_ja": "大気・与圧管理", "job_en": "Atmosphere & Pressure Manager",
+      "district": "habitat-b", "joined": 2022,
+      "bio_ja": "街全体の空気の組成と圧力を24時間監視する。『誰も気づかない仕事が一番うまくいっている証拠』",
+      "bio_en": "Monitors the composition and pressure of the entire city's air, 24 hours a day. 'A job nobody notices is the proof it's going well.'",
+      "diary": [
+        { "date": "2025-09-09", "ja": "酸素濃度、4年間ずっと安定。退屈な記録こそが、私の誇り。", "en": "Oxygen levels stable for four straight years. A boring log is exactly my pride." }
+      ]
+    },
+    {
+      "id": "r20", "name": "Siriporn Wong", "name_ja": "シリポーン・ウォン", "age": 28,
+      "origin_ja": "タイ", "origin_en": "Thailand", "job_ja": "月港 補給管理", "job_en": "Port Supply Coordinator",
+      "district": "port", "joined": 2024,
+      "bio_ja": "地球から来る全ての荷物を仕分け、街に分配する。何が足りないかを誰よりも早く知る人。",
+      "bio_en": "Sorts and distributes every package that arrives from Earth. She knows what the city lacks before anyone else.",
+      "diary": [
+        { "date": "2025-07-14", "ja": "次の補給で本が10冊届く。アンナに伝えたら、初めて笑った顔を見た。", "en": "Ten books arriving on the next shipment. When I told Anna, I saw her smile for the first time." }
+      ]
+    },
+    {
+      "id": "r21", "name": "Gabriel Santos", "name_ja": "ガブリエル・サントス", "age": 37,
+      "origin_ja": "ポルトガル", "origin_en": "Portugal", "job_ja": "通信・地球連絡担当", "job_en": "Earth-Liaison Officer",
+      "district": "plaza", "joined": 2023,
+      "bio_ja": "地球の家族や政府との窓口。良い知らせも悪い知らせも、まず彼を通る。光速の遅れと共に生きている。",
+      "bio_en": "The window to families and governments on Earth. Good news and bad both pass through him first. He lives with the lag of light-speed.",
+      "diary": [
+        { "date": "2024-05-30", "ja": "地球からの通信は片道1.3秒。会話のたびに、ここが遠いと思い知る。", "en": "Earth comms are 1.3 seconds one way. Every conversation reminds me how far this place is." }
+      ]
+    },
+    {
+      "id": "r22", "name": "Wei Zhang", "name_ja": "張 偉", "age": 40,
+      "origin_ja": "中国", "origin_en": "China", "job_ja": "ヘリオン発電区 蓄電技師", "job_en": "Helion Energy-Storage Engineer",
+      "district": "power", "joined": 2022,
+      "bio_ja": "14日間の夜を越えるための巨大な蓄電バンクを守る。『この街の心臓は、夜に動く』",
+      "bio_en": "Guards the massive battery banks that carry the city through the 14-day night. 'This city's heart beats at night.'",
+      "diary": [
+        { "date": "2026-02-28", "ja": "トゥンデの融合炉が初点火。蓄電だけに頼る夜は、もう終わるかもしれない。", "en": "Tunde's fusion reactor had its first ignition. The nights of relying on storage alone may be ending." }
+      ]
+    },
+    {
+      "id": "r23", "name": "Elena Popescu", "name_ja": "エレナ・ポペスク", "age": 32,
+      "origin_ja": "ルーマニア", "origin_en": "Romania", "job_ja": "市立診療所 看護師", "job_en": "City Clinic Nurse",
+      "district": "habitat-b", "joined": 2024,
+      "bio_ja": "デイビッド医師と二人で街の健康を守る。低重力で育つ子どもの体を、誰も見たことがない。だから記録する。",
+      "bio_en": "With Dr. Kim, she keeps the city healthy. No one has seen a child's body grow under low gravity. So she records it.",
+      "diary": [
+        { "date": "2025-12-12", "ja": "診療所の壁の身長グラフに、まだ点のない場所がある。いつか埋まる。", "en": "On the clinic's height chart, there are still spots with no dots. One day they will fill in." }
+      ]
+    },
+    {
+      "id": "r24", "name": "Kwame Mensah", "name_ja": "クワメ・メンサー", "age": 33,
+      "origin_ja": "ケニア", "origin_en": "Kenya", "job_ja": "中央広場 管理人・市の語り部", "job_en": "Central Plaza Keeper & City Storyteller",
+      "district": "plaza", "joined": 2023,
+      "bio_ja": "広場の灯りを点け、消す人。そして夜、子どもたちにMASAFYの物語を語る人。『街は建物じゃない。覚えている人のことだ』",
+      "bio_en": "The one who turns the plaza lights on and off. And at night, the one who tells the children the story of MASAFY. 'A city is not its buildings. It is the people who remember it.'",
+      "diary": [
+        { "date": "2026-04-01", "ja": "建国5周年。広場に30人——大人も子どもも全員が集まった。私は、最初の1エーカーの話をした。", "en": "Fifth anniversary of the founding. All thirty of us — adults and children alike — gathered in the plaza. I told the story of the first acre." }
+      ]
+    },
+    {
+      "id": "c01", "name": "Sora", "name_ja": "そら", "age": 4,
+      "origin_ja": "MASAFY（月生まれ）", "origin_en": "MASAFY (moon-born)", "job_ja": "子ども", "job_en": "Child",
+      "district": "plaza", "joined": 2022, "kind": "child",
+      "bio_ja": "MASAFYで最初に生まれた子。地球を一度も見たことがなく、夜空に浮かぶ青い星を「うみのほし」と呼ぶ。評議長の温室が遊び場。",
+      "bio_en": "The first child ever born in MASAFY. Has never seen Earth in person, and calls the blue star in the sky 'the sea-star.' The founder's greenhouse is the playground.",
+      "diary": [
+        { "date": "2026-03-15", "ja": "きょう、トマトをひとつもらった。あかいボールみたい。", "en": "Today I got one tomato. It looks like a red ball." }
+      ]
+    },
+    {
+      "id": "c02", "name": "Hana", "name_ja": "はな", "age": 3,
+      "origin_ja": "MASAFY（月生まれ）", "origin_en": "MASAFY (moon-born)", "job_ja": "子ども", "job_en": "Child",
+      "district": "habitat-b", "joined": 2023, "kind": "child",
+      "bio_ja": "MASAFYで2番目に生まれた子。診療所の身長グラフに、新しい点が増えるたびに笑う。ユキの森の苔をなでるのが好き。",
+      "bio_en": "The second child born in MASAFY. Laughs every time a new dot is added to the clinic's height chart. Loves to pat the moss in Yuki's forest.",
+      "diary": [
+        { "date": "2026-04-10", "ja": "こけ、ふわふわ。", "en": "The moss is fluffy." }
+      ]
+    },
+    {
+      "id": "c03", "name": "Nadia Al-Sayed", "name_ja": "ナディア・アルサイード", "age": 8,
+      "origin_ja": "エジプト", "origin_en": "Egypt", "job_ja": "市立学校 生徒", "job_en": "City School student",
+      "district": "plaza", "joined": 2022, "kind": "child",
+      "bio_ja": "通信主任ファティマの娘。4歳で月に来た。地球の砂漠と月の砂、どちらも知っている数少ない子。図書館の3冊の紙の本を全部読んだ。",
+      "bio_en": "Daughter of comms lead Fatima. Came to the Moon at age four. One of the few children who knows both Earth's desert and the Moon's dust. Has read all three of the library's paper books.",
+      "diary": [
+        { "date": "2025-12-01", "ja": "紙の本は、めくると音がする。画面はしない。", "en": "Paper books make a sound when you turn them. Screens don't." }
+      ]
+    },
+    {
+      "id": "c04", "name": "Leo Mendes", "name_ja": "レオ・メンデス", "age": 10,
+      "origin_ja": "ブラジル", "origin_en": "Brazil", "job_ja": "市立学校 生徒", "job_en": "City School student",
+      "district": "habitat-a", "joined": 2022, "kind": "child",
+      "bio_ja": "整備士カルロスの息子。低重力のジャンプで誰にも負けない。将来は月港の管制官になりたいと言っている。",
+      "bio_en": "Son of mechanic Carlos. Unbeatable at low-gravity jumps. Says he wants to be a port traffic controller someday.",
+      "diary": [
+        { "date": "2026-02-03", "ja": "中庭の木より高く跳べた。父さんはレゴリスが入るからやめろと言う。", "en": "Jumped higher than the courtyard tree. Dad says stop, the regolith gets in everything." }
+      ]
+    },
+    {
+      "id": "c05", "name": "Tomas Kowalski", "name_ja": "トマス・コワルスキ", "age": 12,
+      "origin_ja": "ポーランド", "origin_en": "Poland", "job_ja": "市立学校 生徒", "job_en": "City School student",
+      "district": "habitat-a", "joined": 2024, "kind": "child",
+      "bio_ja": "司書アンナの息子。学校で一番年上の生徒。月と地球、両方の地理のテストでいつも満点を取る。ソフィア先生の助手のようなもの。",
+      "bio_en": "Son of librarian Anna. The oldest student at the school. Always scores full marks on both the lunar and Earth geography tests. Practically teacher Sofia's assistant.",
+      "diary": [
+        { "date": "2026-01-22", "ja": "下級生に月の海の名前を教えた。湿りの海、嵐の大洋、静かの海。ぼくらの街は湿りの海。", "en": "Taught the younger kids the names of the lunar seas. Sea of Moisture, Ocean of Storms, Sea of Tranquility. Our city is in the Sea of Moisture." }
+      ]
+    },
+    {
+      "id": "c06", "name": "Amani Mensah", "name_ja": "アマニ・メンサー", "age": 6,
+      "origin_ja": "ケニア", "origin_en": "Kenya", "job_ja": "市立学校 生徒", "job_en": "City School student",
+      "district": "plaza", "joined": 2023, "kind": "child",
+      "bio_ja": "語り部であり広場の管理人クワメの子。3歳で月に来た。クワメが物語を語る夜は、いつも一番前に座っている。MASAFYの物語を、もう半分そらで言える。",
+      "bio_en": "Child of Kwame, the storyteller and plaza keeper. Came to the Moon at age three. On the nights Kwame tells stories, always sits in the very front. Can already recite half the story of MASAFY by heart.",
+      "diary": [
+        { "date": "2026-04-01", "ja": "5さいのおはなしかい。さいしょの1エーカーのはなし、ぼくもおぼえた。", "en": "The five-year story night. I learned the story of the first acre too." }
+      ]
+    }
+  ]
+}

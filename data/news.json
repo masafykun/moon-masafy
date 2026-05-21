@@ -1,0 +1,136 @@
+{
+  "articles": [
+    {
+      "title_ja": "新たな入植者がポート・ヒュモラムに到着",
+      "title_en": "First-Time Settler Arrives at Port Humorum",
+      "body_ja": "2026年5月8日、早朝のシフトに合わせて、新しい入植者がポート・ヒュモラムに降り立ちました。彼は、薄明かりの中で地平線を越えてくる月の風景に感激しました。大きなクレーターやシャープな影が描く美しい景色は、彼の期待を超えるものでした。彼が最初に耳にしたのは、地元の制御者、ヨナス・バーグの温かい歓迎の声でした。\n\nヨナスは、入植者に向けて、MASAFYの生活の基本理念である『何も無駄にしない』という考え方を説明しました。新しい仲間たちが喜んで迎え入れられるこの場所では、様々な国の人々が共に生活し、多様な文化が融合しています。入植者は、既に居住している仲間のマリア・ゴンザレスやダニエル・チャンと共に、港の近くで初めての朝食を共にすることになりました。",
+      "body_en": "On May 8, 2026, a first-time settler landed at Port Humorum during the dawn shift. He was captivated by the lunar landscape unfolding before him, with large craters and sharp shadows casting a beautiful scene that exceeded his expectations. The first voice he heard was that of controller Jonas Berg, offering a warm welcome.\n\nJonas took the time to explain the fundamental philosophy of life in MASAFY: 'nothing is wasted.' In this place, new companions are joyfully embraced, as people from different nations coexist, creating a blend of diverse cultures. The settler soon shared his first breakfast near the port with local residents Maria Gonzalez and Daniel Chang, experiencing the camaraderie that defines their community.",
+      "category_ja": "港",
+      "category_en": "Port",
+      "image": "news/2026-05-08-exuz4.webp",
+      "id": "2026-05-08-exuz4",
+      "date": "2026-05-08"
+    },
+    {
+      "title_ja": "新しい本が図書館に到着",
+      "title_en": "A New Book Arrives at the Library",
+      "body_ja": "5月9日、アナさんは図書館の新しい本棚に目を輝かせていた。最新の供給便で到着したのは、宇宙旅行の歴史に関する本『星々の間を旅する』だった。この本は、地球からの特別な便の一部として、厳重に梱包されて運ばれてきた。\n\nこの本は、研究員のマイケルが最初に借りることにした。彼は宇宙探査に興味があり、月の住民たちがどのように宇宙の歴史を学んでいるのかをさらに知りたいと思っていた。アナさんは、彼に本を手渡しながら、次の貸し出しに向けての期待を語った。\n\nアナさんはその後、他の本と共に『星々の間を旅する』を棚に戻しながら、静かな喜びを感じていた。MASAFYの図書館は、コミュニティにとって小さな宝石のような存在であり、彼女は新しい知識がそこに滞在することを心から願っていた。今後、他の住民たちもこの本を手に取ることを楽しみにしているに違いない。",
+      "body_en": "On May 9th, Anna the librarian beamed with delight as she set her eyes on the new addition to the library's shelves. Arriving in the latest supply shipment was the book 'Traveling Among the Stars', a fascinating exploration of the history of space travel. It had been carefully packed and transported as part of a special delivery from Earth.\n\nThe first to borrow the book was Michael, one of MASAFY's researchers. He had a keen interest in space exploration and was eager to learn more about how lunar residents engage with the history of the universe. As Anna handed him the book, she shared her excitement about its potential to spark curiosity among others in the community.\n\nLater, Anna returned 'Traveling Among the Stars' to the shelf alongside its fellow books, feeling a quiet joy. The library in MASAFY is like a little gem for the community, and she hoped that the new knowledge would stay within its walls. It was certain that other residents would look forward to picking up this book in the days to come.",
+      "category_ja": "図書館",
+      "category_en": "Library",
+      "image": "news/2026-05-09-wm6za.webp",
+      "id": "2026-05-09-wm6za",
+      "date": "2026-05-09"
+    },
+    {
+      "title_ja": "月生まれのソラの成長記録",
+      "title_en": "Sora's Remarkable Growth Records",
+      "body_ja": "本日、月生まれの子供ソラの成長に関する驚くべき変化が記録されました。非公式な育成記録の壁チャートに、彼女の身長がここ数ヶ月で急激に伸びていることが示されています。ずっと小柄だったソラの身長は、友人のハルとの遊びの中で特に目立つようになりました。\n\n医療スタッフのキム博士は、ソラの成長を観察し、彼女の健康状態を定期的にチェックしています。「彼女の成長は月の重力の影響を考えると非常に興味深いです」とキム博士は語ります。月の環境がどのように子供の発育に影響を与えるのか、さらなる研究が期待されます。",
+      "body_en": "Today, a remarkable change in the growth of Sora, our moon-born child, has been documented. The informal height chart on the wall reveals a rapid increase in her height over the past few months. Sora, who used to be quite petite, has become notably taller during her playful interactions with her friend Haru.\n\nDr. Kim, part of our medical team, has been closely monitoring Sora's growth and conducting regular health checks. 'Her growth is particularly fascinating considering the influence of lunar gravity,' Dr. Kim remarked. The way the moon's environment affects a child's development raises many questions and beckons further research.",
+      "category_ja": "医療",
+      "category_en": "Clinic",
+      "image": "news/2026-05-10-vqcws.webp",
+      "id": "2026-05-10-vqcws",
+      "date": "2026-05-10"
+    },
+    {
+      "title_ja": "新しい子供部屋の建設が始まりました",
+      "title_en": "Construction Begins on New Children's Room at City Clinic",
+      "body_ja": "2026年5月11日、マサフィの市クリニックで新しい子供部屋の建設が始まりました。ロバート・ヘイズさんは、月面のレゴリスを利用して壁をプリントし、心地よい空間を作り出しています。この新しい施設は、今後の月生まれの子供たちを迎える準備を整えるためのものです。\n\n月生まれの子供たちが2人いるマサフィでは、この新しい部屋の誕生を期待する声が多く聞かれます。住民の中には、新しいスペースでの活動を楽しみにしている家族もいます。この取り組みは、未来の世代への大切な贈り物となることでしょう。",
+      "body_en": "On May 11, 2026, construction began on a new children's room at the city clinic in Masafy. Robert Hayes is utilizing regolith from the Moon to print the walls, crafting a cozy space for future moon-born children. This new facility aims to prepare for the arrival of more moon-born youngsters in our community.\n\nIn Masafy, where two children have already been born on the Moon, many residents are eagerly anticipating the completion of this new room. Families in the community look forward to the activities that will take place in the new space. This initiative stands as an important gift to future generations.",
+      "category_ja": "医療",
+      "category_en": "Healthcare",
+      "image": "news/2026-05-11-7859r.webp",
+      "id": "2026-05-11-7859r",
+      "date": "2026-05-11"
+    },
+    {
+      "title_ja": "アグリリングのソーラーパネル清掃",
+      "title_en": "Cleaning the Solar Panels at the Agri-Ring",
+      "body_ja": "今日、アグリリングのソーラーパネルが静電気によってレゴリスの埃で覆われてしまいました。市民たちは、この影響を最小限に抑えるために協力して清掃を始めました。チームはトゥンデとレナが先導し、彼らの熱意とリーダーシップで団結しました。\n\n清掃作業は午前中に始まり、子供たちも手伝うために参加しました。アグリリングの緑豊かな作物を守るため、住民たちは一丸となって汗を流しました。尘の付着を取り除き、太陽光発電の効率を高めることが目的です。この小さな掃除隊は、MASAFYのコミュニティの強さを象徴するものとなりました。",
+      "body_en": "Today, a patch of static cling caused regolith dust to coat the solar panels at the Agri-Ring. In response, the citizens rallied together to start the cleaning process, led by Tunde and Lena, whose enthusiasm and leadership united the group.\n\nThe cleaning began in the morning, with children joining in to help. Residents worked together, driven by their commitment to protect the lush crops of the Agri-Ring. Their goal was to remove the dust to enhance the efficiency of solar energy generation. This small cleaning brigade became a symbol of the strength of the MASAFY community.",
+      "category_ja": "農業",
+      "category_en": "Agri",
+      "image": "news/2026-05-12-5vwnf.webp",
+      "id": "2026-05-12-5vwnf",
+      "date": "2026-05-12"
+    },
+    {
+      "title_ja": "月の海の名前を学ぶ - ジオグラフィークイズデー",
+      "title_en": "Learning the Names of the Lunar Seas - Geography Quiz Day",
+      "body_ja": "今日は、市の学校でジオグラフィークイズデーが開催されました。トーマスが若い子供たちに月の海の名前を教える特別なセッションを持ちました。彼は、静かに広がる海のシーンを描写し、子供たちの好奇心を刺激しました。子供たちは、海の名前を覚えようと一生懸命に努力しました。\n\nソフィア先生は、教室のレポートをまとめました。彼女は、トーマスが子供たちの積極的な参加を促している様子を見て、嬉しく思っています。彼女は「このような活動は、異なる国の文化を学ぶだけでなく、私たちの住む場所の地理も理解する助けになる」と述べました。試験の後、子供たちは自信を持って月の海について話し、それぞれの名前を誇らしげに繰り返しました。",
+      "body_en": "Today, the city school held its Geography Quiz Day. Tomas led a special session for the younger kids, teaching them the names of the lunar seas. He described scenes of the vast seas with calm precision, sparking the children's curiosity. They worked hard to memorize the names, eager to impress.\n\nTeacher Sofia compiled a classroom report, feeling pleased to see Tomas encouraging active participation among the children. She commented, \"Activities like these not only help us learn about different cultures from around the world but also deepen our understanding of the geography of our new home.\" After the quiz, the kids spoke confidently about the lunar seas, proudly repeating each name.",
+      "category_ja": "学校",
+      "category_en": "School",
+      "image": "news/2026-05-13-38r8v.webp",
+      "id": "2026-05-13-38r8v",
+      "date": "2026-05-13"
+    },
+    {
+      "title_ja": "新しい市民のための導入方法を議論する市議会",
+      "title_en": "Council Discusses Introduction Method for New Residents",
+      "body_ja": "2026年5月14日、MASAFYの市議会が静かな議論を行った。議題は、住民のイングリッド・リュデッシェルによって提案された市憲章の小さな改正についてである。この改正は、新たに入市した住民がどのようにMASAFYに迎え入れられるべきかに焦点を当てている。\n\nイングリッドは、現在の手順が新しい住民にとって少し冷たく感じられると考えている。彼女の提案は、ウェルカムイベントを開催し、既存の住民と新しい住民が交流できる機会を創出することだ。これにより、住民同士のつながりが深まると期待されている。\n\n議会のメンバー、アミール・カーンは、イングリッドの提案に賛同し、自らの経験を共有した。彼は、初めてMASAFYに来た際の孤独感を思い出し、歓迎の重要性を強調した。さらに、他の住民からの意見も集めることが提案され、この改正についての続報が期待されている。\n\nこの静かな市民の瞬間は、MASAFYのコミュニティ精神を改めて考えるきっかけになった。新しい住民がコミュニティに溶け込むための道を築くことは、全ての住民にとって重要な課題だ。",
+      "body_en": "On May 14, 2026, the MASAFY City Council engaged in a quiet discussion. The topic at hand was a small amendment to the charter proposed by resident Ingrid Rydeschel, focusing on how new arrivals should be welcomed into the community.\n\nIngrid expressed her concern that the current procedures feel somewhat cold to new residents. Her proposal suggests hosting a welcome event to create opportunities for existing residents to interact with newcomers, fostering deeper connections among the community.\n\nCouncil member Amir Khan supported Ingrid's proposal, sharing his own experiences. He recalled the loneliness he felt when he first arrived in MASAFY and emphasized the importance of a warm welcome. Additionally, the idea of gathering further feedback from other residents was proposed, and follow-up on this amendment is eagerly anticipated.\n\nThis quiet civic moment served as a reminder of MASAFY's community spirit. Building pathways for new residents to integrate into the community is a vital challenge for all who call this lunar city home.",
+      "category_ja": "行政",
+      "category_en": "Council",
+      "image": "news/2026-05-14-wdzfq.webp",
+      "id": "2026-05-14-wdzfq",
+      "date": "2026-05-14"
+    },
+    {
+      "title_ja": "新しい収穫の喜び",
+      "title_en": "The Joy of a New Harvest",
+      "body_ja": "今日、マサフィのアグリリングでは、新しい収穫が行われました。特に、昨年の秋から育てられた月野菜が豊作でした。青々とした葉っぱと鮮やかな色合いの野菜たちは、住民たちに笑顔をもたらしました。\n\n子どもたちはこの収穫を手伝い、自ら育てた作物を収穫することで、農業の楽しさを学びました。新鮮な月野菜は、すぐに中央広場ホープの地元の食事に使われる予定です。\n\nまた、住民たちが収穫を祝うための小さな集まりを予定しており、楽しいひと時を過ごすことになるでしょう。自然の恵みを受けたこの小さなコミュニティにとって、収穫の時期は特別な意味があります。",
+      "body_en": "Today in MASAFY's Agri-Ring, a new harvest took place. The moon vegetables, grown since last autumn, yielded an impressive bounty. The vibrant colors and lush greenery brought smiles to the faces of residents.\n\nChildren participated in the harvest, learning about the joys of farming by picking the crops they helped nurture. The fresh moon vegetables are set to be used in local meals at Central Plaza Hope.\n\nAdditionally, there are plans for a small gathering to celebrate the harvest, where residents will enjoy each other's company. For this little community, the harvest season holds special significance, reflecting the abundance of nature's gifts.",
+      "category_ja": "文化",
+      "category_en": "Culture",
+      "image": "news/2026-05-15-vyqbm.webp",
+      "id": "2026-05-15-vyqbm",
+      "date": "2026-05-15"
+    },
+    {
+      "title_ja": "新しい農作物の収穫",
+      "title_en": "New Harvest of Crops",
+      "body_ja": "今日は、アグリリングで新しい農作物の収穫が行われました。全員が参加し、色とりどりの野菜が収穫される姿は、MASAFYの自然な美しさを感じさせました。これらの農作物は、住民の食卓に新鮮な栄養を提供します。\n\n特に、今年は異常に大きなトマトが収穫され、子どもたちも大喜びです。一部の住民は、これを使って料理コンテストを開くことを提案しています。みんなで協力して、食材を楽しんでいく様子が垣間見えました。\n\nMASAFYの住民たちは自給自足を大切にしており、この収穫はその精神を体現しています。新鮮な作物を通じて、地域の絆がいっそう深まることを願っています。",
+      "body_en": "Today, we celebrated a new harvest in the Agri-Ring. Everyone participated as a vibrant array of vegetables was gathered, showcasing the natural beauty of MASAFY. These crops will provide fresh nutrition for our residents' tables.\n\nThis year, particularly large tomatoes were harvested, bringing joy to the children. Some residents have suggested organizing a cooking contest using these tomatoes, highlighting the spirit of collaboration in enjoying our local produce.\n\nThe citizens of MASAFY value self-sufficiency, and this harvest embodies that spirit. We hope that through these fresh crops, the bonds within our community continue to strengthen.",
+      "category_ja": "文化",
+      "category_en": "Culture",
+      "image": "news/2026-05-16-j9xag.webp",
+      "id": "2026-05-16-j9xag",
+      "date": "2026-05-16"
+    },
+    {
+      "title_ja": "新たな収穫がもたらした喜び",
+      "title_en": "A Joyful New Harvest",
+      "body_ja": "本日、MASAFYのアグリリングで新しい収穫が行われました。これまでの努力が実を結び、住民は新鮮な野菜や果物を喜んで受け取りました。特に、最近栽培を始めた月トマトが大きな注目を集めています。\n\n住民たちは、その味や栄養価について話し合い、収穫祭を開く計画を立てています。子供たちも参加し、特別な思い出を作ることに決めました。彼らは、どの野菜が一番おいしいかを競うコンテストを考えています。\n\n収穫が進む中で、MASAFYの住民たちは力を合わせて支え合い、持続可能な未来を築くことに力を注いでいます。新しい味覚は、コミュニティの絆をより深めるきっかけとなるでしょう。",
+      "body_en": "Today, a new harvest took place in MASAFY's Agri-Ring. The hard work of our residents has paid off, as they joyfully received fresh vegetables and fruits. Notably, the newly cultivated moon tomatoes have garnered significant attention.\n\nResidents are discussing the flavors and nutritional benefits, planning a harvest festival to celebrate. The children are eager to participate, aiming to create special memories. They have proposed a contest to see which vegetable is the tastiest.\n\nAs the harvest continues, the residents of MASAFY are coming together to support each other and focus on building a sustainable future. This fresh bounty is sure to deepen the bonds within our community.",
+      "category_ja": "文化",
+      "category_en": "Culture",
+      "image": "news/2026-05-17-5bjj2.webp",
+      "id": "2026-05-17-5bjj2",
+      "date": "2026-05-17"
+    },
+    {
+      "title_ja": "新しいハーベスト: アグリリングの収穫",
+      "title_en": "New Harvest: A Bounty from the Agri-Ring",
+      "body_ja": "今日は、アグリリングで新しい収穫がありました。市民たちは、最近の温暖な気候と潤沢な水供給のおかげで、特に美味しいトマトとサラダグリーンを育てることができました。\n\n収穫された野菜は、早速ハビタットドームAとBの共用キッチンに運ばれ、市民たちによって新鮮なサラダに調理されました。豊かな味わいが、住民たちの健康を保つ重要な要素となっています。\n\n子供たちは、採れたての野菜を見て大喜びし、自分たちで育てたものに対する誇りを感じている様子です。今後も、持続可能な農業が我々の生活にどのように寄与していくか注目していきたいと思います。",
+      "body_en": "Today, there was a new harvest at the Agri-Ring. Thanks to the recent warm weather and abundant water supply, citizens have successfully grown particularly delicious tomatoes and salad greens.\n\nThe harvested vegetables were quickly transported to the communal kitchens in Habitat Domes A and B, where they were prepared into fresh salads by the residents. The rich flavors are a vital component in maintaining the health of our community.\n\nThe children were thrilled to see the freshly picked vegetables and seemed proud of what they had cultivated themselves. We look forward to seeing how sustainable agriculture continues to contribute to our lives in the future.",
+      "category_ja": "文化",
+      "category_en": "Culture",
+      "image": "news/2026-05-18-5n5fw.webp",
+      "id": "2026-05-18-5n5fw",
+      "date": "2026-05-18"
+    },
+    {
+      "title_ja": "新たな収穫の喜び",
+      "title_en": "Joy of a New Harvest",
+      "body_ja": "昨日、アグリリングから新鮮な野菜が収穫され、住民たちに配布されました。特に、色とりどりのトマトとサラダリーフが大好評でした。子どもたちも自分たちの手で育てた植物を収穫する喜びを感じています。\n\n収穫後、中央広場ホープでは小さな集まりが開かれ、住民たちがどのようにこれらの新鮮な食材を使うかを話し合いました。皆がそれぞれのレシピを持ち寄り、楽しいひとときを過ごしました。新しい農産物が食卓に登ることで、住民たちの絆がさらに深まることを期待しています。",
+      "body_en": "Yesterday, fresh vegetables were harvested from the Agri-Ring and distributed among the residents. The colorful tomatoes and salad leaves were particularly popular. The children also experienced the joy of harvesting plants they had nurtured themselves.\n\nAfter the harvest, a small gathering was held at Central Plaza Hope, where residents discussed how to utilize the fresh produce. Everyone brought their own recipes, sharing a delightful time together. With these new agricultural products gracing our tables, we hope to see the bonds among residents grow even stronger.",
+      "category_ja": "文化",
+      "category_en": "Culture",
+      "image": "news/2026-05-19-nhbd3.webp",
+      "id": "2026-05-19-nhbd3",
+      "date": "2026-05-19"
+    }
+  ]
+}

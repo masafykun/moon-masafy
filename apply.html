@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MASAFY — Become a Resident</title>
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+<header class="site"></header>
+
+<main>
+  <section class="hero" style="padding:70px 24px 24px;">
+    <div class="wrap">
+      <h1 style="font-size:clamp(2rem,5vw,3rem);" data-i18n="title.apply"></h1>
+      <p class="sub" data-i18n="apply.lead"></p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px;">
+    <div class="wrap">
+      <form class="form-card" id="apply-form">
+        <div class="field">
+          <label data-i18n="form.name"></label>
+          <input type="text" id="f-name" required>
+        </div>
+        <div class="field">
+          <label data-i18n="form.email"></label>
+          <input type="email" id="f-email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label data-i18n="form.age"></label>
+          <input type="number" id="f-age" min="0" max="120">
+        </div>
+        <div class="field">
+          <label data-i18n="form.origin"></label>
+          <input type="text" id="f-origin" required>
+        </div>
+        <div class="field">
+          <label data-i18n="form.skill"></label>
+          <input type="text" id="f-skill" required>
+        </div>
+        <div class="field">
+          <label data-i18n="form.district"></label>
+          <select id="f-district"></select>
+        </div>
+        <div class="field">
+          <label data-i18n="form.reason"></label>
+          <textarea id="f-reason"></textarea>
+        </div>
+        <button type="submit" class="btn" style="width:100%;" data-i18n="form.submit"></button>
+      </form>
+
+      <div class="permit" id="permit">
+        <div class="permit-head">
+          <span class="permit-title" data-i18n="permit.title"></span>
+          <span class="permit-id" id="p-id"></span>
+        </div>
+        <dl>
+          <dt data-i18n="form.name"></dt><dd id="p-name"></dd>
+          <dt data-i18n="form.email"></dt><dd id="p-email"></dd>
+          <dt data-i18n="form.origin"></dt><dd id="p-origin"></dd>
+          <dt data-i18n="form.skill"></dt><dd id="p-skill"></dd>
+          <dt data-i18n="form.district"></dt><dd id="p-district"></dd>
+          <dt data-i18n="permit.issued"></dt><dd id="p-issued-v"></dd>
+        </dl>
+        <p class="seal" data-i18n="permit.welcome"></p>
+        <p class="seal" data-i18n="permit.seal"></p>
+      </div>
+
+      <p class="section-lead" style="text-align:center;margin:30px auto 0;" data-i18n="apply.note"></p>
+      <div class="cta-row">
+        <a class="btn ghost" href="index.html" data-i18n="btn.back"></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site"></footer>
+<script src="js/main.js?v=8"></script>
+<script src="js/i18n.js?v=8"></script>
+<script src="js/apply.js?v=8"></script>
+</body>
+</html>

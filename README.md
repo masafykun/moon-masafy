@@ -3,7 +3,7 @@
 > 湿りの海に生まれた、ひとつの自治都市。
 
 実在の Lunar Deed（月の土地権利書）を出発点にした、架空の月都市 **MASAFY** のWebサイトです。
-建国storyから住人24名のプロフィール、地区マップ、インフラ解説までを全10ページで描き、月の住人になるための申請フォームも備えています。
+建国storyから住人30名（大人24＋子ども6、うち月生まれ2名）のプロフィール、地区マップ、インフラ解説までを全10ページで描き、月の住人になるための申請フォームも備えています。
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -20,10 +20,10 @@
 
 - **全10ページ構成** — トップ・都市紹介・地区マップ・インフラ・住人・行政・タイムライン・申請ほか
 - **16言語対応** — アジア8言語＋EU8言語。`data-i18n` 属性方式の言語スイッチャ
-- **住人24名** — 名前・出身・職業・経歴・日記をAIで一括生成し、JSONで固定
+- **住人30名** — 名前・年齢・出身・職業・経歴・日記をAIで一括生成し、JSONで固定。プロフィール写真は `gpt-image-2` で生成（一部は植物・鉱物などのシンボル写真）
 - **地区マップ** — Leaflet で居住ドーム・農業区・発電区・月港などを表示
 - **月の住人 申請フォーム** — 送信すると「仮住民票」を表示
-- **ニュース & フィード** — 建国〜現在の時間軸に沿った記事と画像
+- **ニュース & フィード** — VPSのcronで毎日自動更新（ニュース1本/日、フィード5件/日）。テキストは `gpt-4o-mini`、画像は `gpt-image-2`
 - **ビルド不要** — 素のHTML/CSS/JS。静的配信のみ
 
 ---
@@ -57,8 +57,24 @@ moon-masafy/
 ├── js/                     # ページ別ロジック ＋ i18n.js
 ├── data/                   # residents / news / feed の JSON
 ├── assets/                 # 画像（アバター・ニュース・フィードほか）
-└── vendor/                 # Leaflet
+├── vendor/                 # Leaflet
+└── scripts/                # generate.py（cron用ジェネレータ）, crontab.txt
 ```
+
+---
+
+## 🤖 自動コンテンツ生成（cron）
+
+`scripts/generate.py` がVPS `/opt/moon-masafy/generate.py` に配置されてcronで動く。
+
+| ジョブ | スケジュール（JST） | 内容 |
+|---|---|---|
+| News | 毎日 09:30 | 1本生成、画像付き、同日重複は自動スキップ |
+| Feed | 08:30 / 12:30 / 16:30 / 20:30 / 23:15 | 住人ランダム1名から1投稿、画像20%確率 |
+
+- OpenAI APIキー: VPS `/etc/moon-masafy/openai_key`（mode 600、`www-data`非読み）
+- ログ: VPS `/var/log/moon-masafy/cron.log`
+- バックフィル用に `python3 generate.py news YYYY-MM-DD` で日付指定生成も可能
 
 ---
 
